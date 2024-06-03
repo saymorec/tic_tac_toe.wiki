@@ -1,0 +1,1 @@
+Welcome to the Tic Tac Toe Game Wiki! Here, you'll find comprehensive documentation on the game's logic, including event handling, game status checks, rendering, and more. Use the navigation to explore different aspects of the game.
